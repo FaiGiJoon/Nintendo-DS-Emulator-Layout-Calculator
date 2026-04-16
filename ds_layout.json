@@ -1,0 +1,19 @@
+{
+    "monitor_resolution": "2560x1440",
+    "orientation": "horizontal",
+    "gap": 20,
+    "top_screen": {
+        "x": 0.0,
+        "y": 243.75,
+        "width": 1270.0,
+        "height": 952.5,
+        "scale": 4.9609
+    },
+    "bottom_screen": {
+        "x": 1290.0,
+        "y": 243.75,
+        "width": 1270.0,
+        "height": 952.5,
+        "scale": 4.9609
+    }
+}
