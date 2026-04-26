@@ -1,0 +1,7890 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbasaur",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 2,
+    "name": "Ivysaur",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 3,
+    "name": "Venusaur",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 5,
+    "name": "Charmeleon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 6,
+    "name": "Charizard",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 7,
+    "name": "Squirtle",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 8,
+    "name": "Wartortle",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 9,
+    "name": "Blastoise",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 10,
+    "name": "Caterpie",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 11,
+    "name": "Metapod",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 12,
+    "name": "Butterfree",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 13,
+    "name": "Weedle",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 14,
+    "name": "Kakuna",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 15,
+    "name": "Beedrill",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 16,
+    "name": "Pidgey",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 17,
+    "name": "Pidgeotto",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 18,
+    "name": "Pidgeot",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 19,
+    "name": "Rattata",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 20,
+    "name": "Raticate",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 21,
+    "name": "Spearow",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 22,
+    "name": "Fearow",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 23,
+    "name": "Ekans",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 24,
+    "name": "Arbok",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 25,
+    "name": "Pikachu",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 26,
+    "name": "Raichu",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 27,
+    "name": "Sandshrew",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 28,
+    "name": "Sandslash",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 29,
+    "name": "Nidoran\u2640",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 30,
+    "name": "Nidorina",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 31,
+    "name": "Nidoqueen",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 32,
+    "name": "Nidoran\u2642",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 33,
+    "name": "Nidorino",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 34,
+    "name": "Nidoking",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 35,
+    "name": "Clefairy",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 36,
+    "name": "Clefable",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 37,
+    "name": "Vulpix",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 38,
+    "name": "Ninetales",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 39,
+    "name": "Jigglypuff",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 40,
+    "name": "Wigglytuff",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 41,
+    "name": "Zubat",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 42,
+    "name": "Golbat",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 43,
+    "name": "Oddish",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 44,
+    "name": "Gloom",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 45,
+    "name": "Vileplume",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 46,
+    "name": "Paras",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 47,
+    "name": "Parasect",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 48,
+    "name": "Venonat",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 49,
+    "name": "Venomoth",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 50,
+    "name": "Diglett",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 51,
+    "name": "Dugtrio",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 52,
+    "name": "Meowth",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 53,
+    "name": "Persian",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 54,
+    "name": "Psyduck",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 55,
+    "name": "Golduck",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 56,
+    "name": "Mankey",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 57,
+    "name": "Primeape",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 58,
+    "name": "Growlithe",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 59,
+    "name": "Arcanine",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 60,
+    "name": "Poliwag",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 61,
+    "name": "Poliwhirl",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 62,
+    "name": "Poliwrath",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 63,
+    "name": "Abra",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 64,
+    "name": "Kadabra",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 65,
+    "name": "Alakazam",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 66,
+    "name": "Machop",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 67,
+    "name": "Machoke",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 68,
+    "name": "Machamp",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 69,
+    "name": "Bellsprout",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 70,
+    "name": "Weepinbell",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 71,
+    "name": "Victreebel",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 72,
+    "name": "Tentacool",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 73,
+    "name": "Tentacruel",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 74,
+    "name": "Geodude",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 75,
+    "name": "Graveler",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 76,
+    "name": "Golem",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 77,
+    "name": "Ponyta",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 78,
+    "name": "Rapidash",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 79,
+    "name": "Slowpoke",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 80,
+    "name": "Slowbro",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 81,
+    "name": "Magnemite",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 82,
+    "name": "Magneton",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 83,
+    "name": "Farfetch'd",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 84,
+    "name": "Doduo",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 85,
+    "name": "Dodrio",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 86,
+    "name": "Seel",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 87,
+    "name": "Dewgong",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 88,
+    "name": "Grimer",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 89,
+    "name": "Muk",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 90,
+    "name": "Shellder",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 91,
+    "name": "Cloyster",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 92,
+    "name": "Gastly",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 93,
+    "name": "Haunter",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 94,
+    "name": "Gengar",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 95,
+    "name": "Onix",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 96,
+    "name": "Drowzee",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 97,
+    "name": "Hypno",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 98,
+    "name": "Krabby",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 99,
+    "name": "Kingler",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 100,
+    "name": "Voltorb",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 101,
+    "name": "Electrode",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 102,
+    "name": "Exeggcute",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 103,
+    "name": "Exeggutor",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 104,
+    "name": "Cubone",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 105,
+    "name": "Marowak",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 106,
+    "name": "Hitmonlee",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 107,
+    "name": "Hitmonchan",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 108,
+    "name": "Lickitung",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 109,
+    "name": "Koffing",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 110,
+    "name": "Weezing",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 111,
+    "name": "Rhyhorn",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 112,
+    "name": "Rhydon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 113,
+    "name": "Chansey",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 114,
+    "name": "Tangela",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 115,
+    "name": "Kangaskhan",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 116,
+    "name": "Horsea",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 117,
+    "name": "Seadra",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 118,
+    "name": "Goldeen",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 119,
+    "name": "Seaking",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 120,
+    "name": "Staryu",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 121,
+    "name": "Starmie",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 122,
+    "name": "Mr. Mime",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 123,
+    "name": "Scyther",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 124,
+    "name": "Jynx",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 125,
+    "name": "Electabuzz",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 126,
+    "name": "Magmar",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 127,
+    "name": "Pinsir",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 128,
+    "name": "Tauros",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 129,
+    "name": "Magikarp",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 130,
+    "name": "Gyarados",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 131,
+    "name": "Lapras",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 132,
+    "name": "Ditto",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 133,
+    "name": "Eevee",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 134,
+    "name": "Vaporeon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 135,
+    "name": "Jolteon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 136,
+    "name": "Flareon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 137,
+    "name": "Porygon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 138,
+    "name": "Omanyte",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 139,
+    "name": "Omastar",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 140,
+    "name": "Kabuto",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 141,
+    "name": "Kabutops",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 142,
+    "name": "Aerodactyl",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 143,
+    "name": "Snorlax",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 144,
+    "name": "Articuno",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 145,
+    "name": "Zapdos",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 146,
+    "name": "Moltres",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 147,
+    "name": "Dratini",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 148,
+    "name": "Dragonair",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 149,
+    "name": "Dragonite",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 150,
+    "name": "Mewtwo",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 151,
+    "name": "Mew",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 152,
+    "name": "Chikorita",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 153,
+    "name": "Bayleef",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 154,
+    "name": "Meganium",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 155,
+    "name": "Cyndaquil",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 156,
+    "name": "Quilava",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 157,
+    "name": "Typhlosion",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 158,
+    "name": "Totodile",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 159,
+    "name": "Croconaw",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 160,
+    "name": "Feraligatr",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 161,
+    "name": "Sentret",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 162,
+    "name": "Furret",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 163,
+    "name": "Hoothoot",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 164,
+    "name": "Noctowl",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 165,
+    "name": "Ledyba",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 166,
+    "name": "Ledian",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 167,
+    "name": "Spinarak",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 168,
+    "name": "Ariados",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 169,
+    "name": "Crobat",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 170,
+    "name": "Chinchou",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 171,
+    "name": "Lanturn",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 172,
+    "name": "Pichu",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 173,
+    "name": "Cleffa",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 174,
+    "name": "Igglybuff",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 175,
+    "name": "Togepi",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 176,
+    "name": "Togetic",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 177,
+    "name": "Natu",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 178,
+    "name": "Xatu",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 179,
+    "name": "Mareep",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 180,
+    "name": "Flaaffy",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 181,
+    "name": "Ampharos",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 182,
+    "name": "Bellossom",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 183,
+    "name": "Marill",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 184,
+    "name": "Azumarill",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 185,
+    "name": "Sudowoodo",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 186,
+    "name": "Politoed",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 187,
+    "name": "Hoppip",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 188,
+    "name": "Skiploom",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 189,
+    "name": "Jumpluff",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 190,
+    "name": "Aipom",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 191,
+    "name": "Sunkern",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 192,
+    "name": "Sunflora",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 193,
+    "name": "Yanma",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 194,
+    "name": "Wooper",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 195,
+    "name": "Quagsire",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 196,
+    "name": "Espeon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 197,
+    "name": "Umbreon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 198,
+    "name": "Murkrow",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 199,
+    "name": "Slowking",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 200,
+    "name": "Misdreavus",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 201,
+    "name": "Unown",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 202,
+    "name": "Wobbuffet",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 203,
+    "name": "Girafarig",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 204,
+    "name": "Pineco",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 205,
+    "name": "Forretress",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 206,
+    "name": "Dunsparce",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 207,
+    "name": "Gligar",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 208,
+    "name": "Steelix",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 209,
+    "name": "Snubbull",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 210,
+    "name": "Granbull",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 211,
+    "name": "Qwilfish",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 212,
+    "name": "Scizor",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 213,
+    "name": "Shuckle",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 214,
+    "name": "Heracross",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 215,
+    "name": "Sneasel",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 216,
+    "name": "Teddiursa",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 217,
+    "name": "Ursaring",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 218,
+    "name": "Slugma",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 219,
+    "name": "Magcargo",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 220,
+    "name": "Swinub",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 221,
+    "name": "Piloswine",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 222,
+    "name": "Corsola",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 223,
+    "name": "Remoraid",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 224,
+    "name": "Octillery",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 225,
+    "name": "Delibird",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 226,
+    "name": "Mantine",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 227,
+    "name": "Skarmory",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 228,
+    "name": "Houndour",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 229,
+    "name": "Houndoom",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 230,
+    "name": "Kingdra",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 231,
+    "name": "Phanpy",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 232,
+    "name": "Donphan",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 233,
+    "name": "Porygon2",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 234,
+    "name": "Stantler",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 235,
+    "name": "Smeargle",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 236,
+    "name": "Tyrogue",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 237,
+    "name": "Hitmontop",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 238,
+    "name": "Smoochum",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 239,
+    "name": "Elekid",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 240,
+    "name": "Magby",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 241,
+    "name": "Miltank",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 242,
+    "name": "Blissey",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 243,
+    "name": "Raikou",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 244,
+    "name": "Entei",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 245,
+    "name": "Suicune",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 246,
+    "name": "Larvitar",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 247,
+    "name": "Pupitar",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 248,
+    "name": "Tyranitar",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 249,
+    "name": "Lugia",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 250,
+    "name": "Ho-Oh",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 251,
+    "name": "Celebi",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 252,
+    "name": "Treecko",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 253,
+    "name": "Grovyle",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 254,
+    "name": "Sceptile",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 255,
+    "name": "Torchic",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 256,
+    "name": "Combusken",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 257,
+    "name": "Blaziken",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 258,
+    "name": "Mudkip",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 259,
+    "name": "Marshtomp",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 260,
+    "name": "Swampert",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 261,
+    "name": "Poochyena",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 262,
+    "name": "Mightyena",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 263,
+    "name": "Zigzagoon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 264,
+    "name": "Linoone",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 265,
+    "name": "Wurmple",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 266,
+    "name": "Silcoon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 267,
+    "name": "Beautifly",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 268,
+    "name": "Cascoon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 269,
+    "name": "Dustox",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 270,
+    "name": "Lotad",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 271,
+    "name": "Lombre",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 272,
+    "name": "Ludicolo",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 273,
+    "name": "Seedot",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 274,
+    "name": "Nuzleaf",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 275,
+    "name": "Shiftry",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 276,
+    "name": "Taillow",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 277,
+    "name": "Swellow",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 278,
+    "name": "Wingull",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 279,
+    "name": "Pelipper",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 280,
+    "name": "Ralts",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 281,
+    "name": "Kirlia",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 282,
+    "name": "Gardevoir",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 283,
+    "name": "Surskit",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 284,
+    "name": "Masquerain",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 285,
+    "name": "Shroomish",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 286,
+    "name": "Breloom",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 287,
+    "name": "Slakoth",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 288,
+    "name": "Vigoroth",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 289,
+    "name": "Slaking",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 290,
+    "name": "Nincada",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 291,
+    "name": "Ninjask",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 292,
+    "name": "Shedinja",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 293,
+    "name": "Whismur",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 294,
+    "name": "Loudred",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 295,
+    "name": "Exploud",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 296,
+    "name": "Makuhita",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 297,
+    "name": "Hariyama",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 298,
+    "name": "Azurill",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 299,
+    "name": "Nosepass",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 300,
+    "name": "Skitty",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 301,
+    "name": "Delcatty",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 302,
+    "name": "Sableye",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 303,
+    "name": "Mawile",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 304,
+    "name": "Aron",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 305,
+    "name": "Lairon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 306,
+    "name": "Aggron",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 307,
+    "name": "Meditite",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 308,
+    "name": "Medicham",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 309,
+    "name": "Electrike",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 310,
+    "name": "Manectric",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 311,
+    "name": "Plusle",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 312,
+    "name": "Minun",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 313,
+    "name": "Volbeat",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 314,
+    "name": "Illumise",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 315,
+    "name": "Roselia",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 316,
+    "name": "Gulpin",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 317,
+    "name": "Swalot",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 318,
+    "name": "Carvanha",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 319,
+    "name": "Sharpedo",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 320,
+    "name": "Wailmer",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 321,
+    "name": "Wailord",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 322,
+    "name": "Numel",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 323,
+    "name": "Camerupt",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 324,
+    "name": "Torkoal",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 325,
+    "name": "Spoink",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 326,
+    "name": "Grumpig",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 327,
+    "name": "Spinda",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 328,
+    "name": "Trapinch",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 329,
+    "name": "Vibrava",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 330,
+    "name": "Flygon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 331,
+    "name": "Cacnea",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 332,
+    "name": "Cacturne",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 333,
+    "name": "Swablu",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 334,
+    "name": "Altaria",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 335,
+    "name": "Zangoose",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 336,
+    "name": "Seviper",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 337,
+    "name": "Lunatone",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 338,
+    "name": "Solrock",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 339,
+    "name": "Barboach",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 340,
+    "name": "Whiscash",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 341,
+    "name": "Corphish",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 342,
+    "name": "Crawdaunt",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 343,
+    "name": "Baltoy",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 344,
+    "name": "Claydol",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 345,
+    "name": "Lileep",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 346,
+    "name": "Cradily",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 347,
+    "name": "Anorith",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 348,
+    "name": "Armaldo",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 349,
+    "name": "Feebas",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 350,
+    "name": "Milotic",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 351,
+    "name": "Castform",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 352,
+    "name": "Kecleon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 353,
+    "name": "Shuppet",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 354,
+    "name": "Banette",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 355,
+    "name": "Duskull",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 356,
+    "name": "Dusclops",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 357,
+    "name": "Tropius",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 358,
+    "name": "Chimecho",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 359,
+    "name": "Absol",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 360,
+    "name": "Wynaut",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 361,
+    "name": "Snorunt",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 362,
+    "name": "Glalie",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 363,
+    "name": "Spheal",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 364,
+    "name": "Sealeo",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 365,
+    "name": "Walrein",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 366,
+    "name": "Clamperl",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 367,
+    "name": "Huntail",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 368,
+    "name": "Gorebyss",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 369,
+    "name": "Relicanth",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 370,
+    "name": "Luvdisc",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 371,
+    "name": "Bagon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 372,
+    "name": "Shelgon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 373,
+    "name": "Salamence",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 374,
+    "name": "Beldum",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 375,
+    "name": "Metang",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 376,
+    "name": "Metagross",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 377,
+    "name": "Regirock",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 378,
+    "name": "Regice",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 379,
+    "name": "Registeel",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 380,
+    "name": "Latias",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 381,
+    "name": "Latios",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 382,
+    "name": "Kyogre",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 383,
+    "name": "Groudon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 384,
+    "name": "Rayquaza",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 385,
+    "name": "Jirachi",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 386,
+    "name": "Deoxys",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 387,
+    "name": "Turtwig",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 388,
+    "name": "Grotle",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 389,
+    "name": "Torterra",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 390,
+    "name": "Chimchar",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 391,
+    "name": "Monferno",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 392,
+    "name": "Infernape",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 393,
+    "name": "Piplup",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 394,
+    "name": "Prinplup",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 395,
+    "name": "Empoleon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 396,
+    "name": "Starly",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 397,
+    "name": "Staravia",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 398,
+    "name": "Staraptor",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 399,
+    "name": "Bidoof",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 400,
+    "name": "Bibarel",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 401,
+    "name": "Kricketot",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 402,
+    "name": "Kricketune",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 403,
+    "name": "Shinx",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 404,
+    "name": "Luxio",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 405,
+    "name": "Luxray",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 406,
+    "name": "Budew",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 407,
+    "name": "Roserade",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 408,
+    "name": "Cranidos",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 409,
+    "name": "Rampardos",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 410,
+    "name": "Shieldon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 411,
+    "name": "Bastiodon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 412,
+    "name": "Burmy",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 413,
+    "name": "Wormadam",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 414,
+    "name": "Mothim",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 415,
+    "name": "Combee",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 416,
+    "name": "Vespiquen",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 417,
+    "name": "Pachirisu",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 418,
+    "name": "Buizel",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 419,
+    "name": "Floatzel",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 420,
+    "name": "Cherubi",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 421,
+    "name": "Cherrim",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 422,
+    "name": "Shellos",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 423,
+    "name": "Gastrodon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 424,
+    "name": "Ambipom",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 425,
+    "name": "Drifloon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 426,
+    "name": "Drifblim",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 427,
+    "name": "Buneary",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 428,
+    "name": "Lopunny",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 429,
+    "name": "Mismagius",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 430,
+    "name": "Honchkrow",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 431,
+    "name": "Glameow",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 432,
+    "name": "Purugly",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 433,
+    "name": "Chingling",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 434,
+    "name": "Stunky",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 435,
+    "name": "Skuntank",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 436,
+    "name": "Bronzor",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 437,
+    "name": "Bronzong",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 438,
+    "name": "Bonsly",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 439,
+    "name": "Mime Jr.",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 440,
+    "name": "Happiny",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 441,
+    "name": "Chatot",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 442,
+    "name": "Spiritomb",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 443,
+    "name": "Gible",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 444,
+    "name": "Gabite",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 445,
+    "name": "Garchomp",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 446,
+    "name": "Munchlax",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 447,
+    "name": "Riolu",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 448,
+    "name": "Lucario",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 449,
+    "name": "Hippopotas",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 450,
+    "name": "Hippowdon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 451,
+    "name": "Skorupi",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 452,
+    "name": "Drapion",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 453,
+    "name": "Croagunk",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 454,
+    "name": "Toxicroak",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 455,
+    "name": "Carnivine",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 456,
+    "name": "Finneon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 457,
+    "name": "Lumineon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 458,
+    "name": "Mantyke",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 459,
+    "name": "Snover",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 460,
+    "name": "Abomasnow",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 461,
+    "name": "Weavile",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 462,
+    "name": "Magnezone",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 463,
+    "name": "Lickilicky",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 464,
+    "name": "Rhyperior",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 465,
+    "name": "Tangrowth",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 466,
+    "name": "Electivire",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 467,
+    "name": "Magmortar",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 468,
+    "name": "Togekiss",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 469,
+    "name": "Yanmega",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 470,
+    "name": "Leafeon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 471,
+    "name": "Glaceon",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 472,
+    "name": "Gliscor",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 473,
+    "name": "Mamoswine",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 474,
+    "name": "Porygon-Z",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 475,
+    "name": "Gallade",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 476,
+    "name": "Probopass",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 477,
+    "name": "Dusknoir",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 478,
+    "name": "Froslass",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 479,
+    "name": "Rotom",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 480,
+    "name": "Uxie",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 481,
+    "name": "Mesprit",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 482,
+    "name": "Azelf",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 483,
+    "name": "Dialga",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 484,
+    "name": "Palkia",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 485,
+    "name": "Heatran",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 486,
+    "name": "Regigigas",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 487,
+    "name": "Giratina",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 488,
+    "name": "Cresselia",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 489,
+    "name": "Phione",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 490,
+    "name": "Manaphy",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 491,
+    "name": "Darkrai",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 492,
+    "name": "Shaymin",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  },
+  {
+    "id": 493,
+    "name": "Arceus",
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "pbr_accessible": true
+  }
+]
